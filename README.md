@@ -1,6 +1,6 @@
 # Olymp-Cup
 
-<img src="https://github.com/NebulaStack-prog/Olymp-Cup/blob/main/NC.png" width="200" height="230">
+<img src="https://github.com/NebulaStack-prog/Olymp-Cup/blob/main/NC.jpg" width="200" height="230">
 
 ## Computer science
 
